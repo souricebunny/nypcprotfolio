@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ruhani Gill’s portfolio, told as a cinematic ride through New York.">
+  <title>Ruhani Gill · New York, in Transit</title>
+  <link rel="preload" as="image" href="ruhani-mosaic.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="prints.css?v=5">
+  <script type="module" src="prints.js?v=2"></script>
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+  <script type="module" src="ride.js?v=6"></script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to portfolio</a>
+  <main id="top" tabindex="-1">
+    <h1 class="sr-only">Ruhani Gill</h1>
+    <section class="journey" aria-label="Ride through New York" aria-describedby="route-description">
+      <p id="route-description" class="sr-only">Look up from Ruhani Gill’s tiled name to the Manhattan &amp; Brooklyn sign above the platform, then move through the open subway doors. The camera lingers on a poster reading “I’m a 3rd year CS major and I love designing”, sweeps to a green pancake and coffee poster reading “Baking cookies, filling journals &amp; dreaming of NYC.”, then turns to the window as the white-tiled station wall gives way to daylight. The view opens onto Lower Manhattan and the harborfront. A passenger jet marked with X leaves two white trails above a blue LinkedIn balloon. A vintage instant camera and a pink and orange Polaroid with a hand-drawn white Instagram icon sit on the promenade bench beside a folded Medium newspaper featuring the Brooklyn Bridge and Manhattan skyline, an iced latte and matcha from Blank Street, and an open journal with a hand-drawn GitHub logo. Select the instant camera to see three personal photos and handwritten notes. As the bench leaves the frame, a stamped postcard flies over the pavement. Select it to send me an email.</p>
+      <div id="platform" class="anchor" tabindex="-1" role="group" aria-label="Platform"></div>
+      <div id="board" class="anchor" tabindex="-1" role="group" aria-label="Subway"></div>
+      <div id="harbor" class="anchor" tabindex="-1" role="group" aria-label="Harbor"></div>
+      <div id="promenade" class="anchor" tabindex="-1" role="group" aria-label="Promenade"></div>
+      <div id="postcard" class="anchor" tabindex="-1" role="group" aria-label="Postcard"></div>
+      <div class="stage">
+        <div id="fallback" data-stop="0" aria-hidden="true"></div>
+        <canvas id="city" aria-hidden="true"></canvas>
+        <div class="sky-links" hidden>
+          <a class="sky-balloon" href="https://www.linkedin.com/in/ruhanigill29/" target="_blank" rel="noopener noreferrer" aria-label="Ruhani Gill on LinkedIn (opens in a new tab)">
+            <img src="linkedin-aerostat.png" width="420" height="565" alt="" decoding="async" fetchpriority="low">
+          </a>
+          <div class="flight">
+            <canvas aria-hidden="true"></canvas>
+            <a class="jet" href="https://x.com/ruhaniiiwest" target="_blank" rel="noopener noreferrer" aria-label="Ruhani Gill on X (opens in a new tab)">
+              <img src="x-jet.png" width="840" height="280" alt="" draggable="false" decoding="async" fetchpriority="low">
+            </a>
+          </div>
+        </div>
+        <div class="bench-links" hidden>
+          <a class="polaroid" href="https://www.instagram.com/ruhaniiigill/" target="_blank" rel="noopener noreferrer" aria-label="Ruhani Gill on Instagram (opens in a new tab)">
+            <span class="insta-print" aria-hidden="true"><span class="insta-photo"></span></span>
+          </a>
+          <button class="film-camera" type="button" aria-haspopup="dialog" aria-controls="prints" aria-label="Open Ruhani’s Polaroids" title="View my Polaroids"></button>
+          <a class="newspaper" href="https://medium.com/@ruhanigill" target="_blank" rel="noopener noreferrer" aria-label="Ruhani Gill on Medium (opens in a new tab)"></a>
+          <span class="drinks" aria-hidden="true"></span>
+          <a class="journal" href="https://github.com/souricebunny" target="_blank" rel="noopener noreferrer" aria-label="Ruhani Gill on GitHub (opens in a new tab)" title="GitHub"></a>
+        </div>
+        <a class="postcard" hidden href="mailto:ruhanigill194@gmail.com" aria-label="Email Ruhani Gill at ruhanigill194@gmail.com"></a>
+        <a data-cue="opening" href="#platform" inert>a ride to new york city</a>
+        <span data-cue="platform" inert>scroll to board the train</span>
+        <span data-cue="subway" inert>about me</span>
+        <span data-cue="sky" inert>follow me through the skyline<br><small>click on the plane or hot air balloon</small></span>
+        <span data-cue="bench" inert>photographs, pages &amp; sketches</span>
+        <span data-cue="mail" inert>write to me</span>
+      </div>
+    </section>
+    <section id="work" tabindex="-1" class="work" aria-labelledby="work-heading">
+      <div class="work-scene">
+        <div class="work-inner">
+          <span data-cue="work" inert>my projects</span>
+          <h2 id="work-heading">
+            <span class="sr-only">What I've Been Up To</span>
+            <img class="wide-title" src="up-to.png" width="3429" height="283" alt="" loading="lazy">
+            <img class="short-title" src="what-ive.png" width="1173" height="213" alt="" loading="lazy">
+            <img class="short-title" src="been-up-to.png" width="1350" height="214" alt="" loading="lazy">
+          </h2>
+          <article class="project" aria-labelledby="neuro-title">
+            <div class="project-print neuro" aria-hidden="true"></div>
+            <div class="project-copy">
+              <h3 id="neuro-title"><img src="neuro.png" alt="Neuromarketing" width="2036" height="162" loading="lazy"></h3>
+              <p>Which moments in an ad are likely to hold your attention? I analysed facial expressions on screen and modelled how viewers might respond to each scene in ads for Lay’s, Colgate and Surf Excel.</p>
+            </div>
+          </article>
+          <article class="project" aria-labelledby="hangout-title">
+            <div class="project-print hangout" aria-hidden="true"></div>
+            <div class="project-copy">
+              <h3 id="hangout-title"><img src="hangout.png" alt="Hangout Hero" width="1694" height="162" loading="lazy"></h3>
+              <p>Give Hangout Hero a neighbourhood, a budget and a few hours. Its AI planner builds an itinerary around your interests, from café hopping to local history, with time set aside for each stop.</p>
+            </div>
+          </article>
+          <article class="project" aria-labelledby="kafe-title">
+            <div class="project-print kafe" aria-hidden="true"></div>
+            <div class="project-copy">
+              <h3 id="kafe-title"><img src="kafe.png" alt="KafeSimu" width="1106" height="162" loading="lazy"></h3>
+              <p>I built a 3D espresso bar where you make an iced latte by hand. Grind 18 grams of coffee, tamp the grounds, pull a shot and watch it swirl into cold milk.</p>
+            </div>
+          </article>
+          <article class="project" aria-labelledby="candle-title">
+            <div class="project-print candle" aria-hidden="true"></div>
+            <div class="project-copy">
+              <h3 id="candle-title"><img src="candle.png" alt="Candlelightbowl" width="2179" height="150" loading="lazy"></h3>
+              <p>An interactive still life inspired by Diwali. Glide a finger or cursor across the water to send seven floating candles and scattered flowers drifting around a brass bowl.</p>
+            </div>
+          </article>
+          <article class="project" aria-labelledby="pitwall-title">
+            <div class="project-print pitwall" aria-hidden="true"></div>
+            <div class="project-copy">
+              <h3 id="pitwall-title"><img src="pitwall.png" alt="PITWALL" width="979" height="144" loading="lazy"></h3>
+              <p>For TrackShift 2026, we built an F1 strategy tool that uses race data to predict whether fresh tyres will save enough time to justify a pit stop, even if the driver rejoins in traffic.</p>
+            </div>
+          </article>
+          <footer>
+            <nav aria-label="Revisit the ride">
+              <a href="#top">Back to the mosaic</a>
+              <a href="#platform">Platform</a>
+              <a href="#board">Subway</a>
+              <a href="#harbor">Harbor</a>
+              <a href="#promenade">Promenade</a>
+              <a href="#postcard">Postcard</a>
+            </nav>
+
+            <details>
+              <summary>Photo credit</summary>
+              <p>Lower Manhattan from Jersey City, November 2014, panorama 1 by King of Hearts, Wikimedia Commons. Adapted and animated under <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
+            </details>
+          </footer>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="prints" aria-label="Ruhani’s Polaroids">
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <filter id="instant-film" color-interpolation-filters="sRGB">
+          <feColorMatrix type="saturate" values=".68"/>
+          <feComponentTransfer>
+            <feFuncR type="table" tableValues=".035 .075 .22 .40 .61 .77 .89 .97 1"/>
+            <feFuncG type="table" tableValues=".075 .125 .235 .385 .55 .69 .825 .925 .985"/>
+            <feFuncB type="table" tableValues=".042 .079 .215 .415 .60 .75 .87 .945 .985"/>
+          </feComponentTransfer>
+        </filter>
+      </defs>
+    </svg>
+    <button class="close-prints" type="button" aria-label="Close photos" autofocus>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg>
+    </button>
+    <div class="print-roll">
+      <figure>
+        <div class="exposure">
+          <img src="prints/cafe.jpg" alt="Ruhani sitting under a tiled arch at a café" loading="lazy">
+        </div>
+        <figcaption>The second I get an idea, I start working on it.</figcaption>
+      </figure>
+      <figure>
+        <div class="exposure">
+          <img src="prints/tiara.jpg" alt="Ruhani smiling with her eyes closed, wearing a tiara" loading="lazy">
+          <svg class="ink-hearts" viewBox="0 0 64 48" aria-hidden="true">
+            <path d="M15 27C12 21 1 13 4 9Q8 4 15 15C19 0 28 0 24 12L14 29M46 44C43 37 28 29 31 24Q34 18 45 30C52 11 65 15 57 28L43 44"/>
+          </svg>
+        </div>
+        <figcaption>I went from making posters for my college club to building UIs at hackathons. Now I’m down a Three.js rabbit hole.</figcaption>
+      </figure>
+      <figure>
+        <div class="exposure">
+          <img src="prints/doorway.jpg" alt="Ruhani looking to the side by a sunlit doorway" loading="lazy">
+        </div>
+        <figcaption>I’m always open to feedback. (Okay, only when I’m in a good mood.)</figcaption>
+      </figure>
+    </div>
+    <div class="print-controls">
+      <button type="button" aria-label="Previous photo"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
+      <output aria-label="Current photo">1 / 3</output>
+      <button type="button" aria-label="Next photo"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

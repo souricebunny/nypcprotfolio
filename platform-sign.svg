@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+  <defs>
+    <radialGradient id="enamel" cx="68%" cy="0%" r="98%">
+      <stop stop-color="#625f58"/><stop offset=".48" stop-color="#353431"/><stop offset="1" stop-color="#171716"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#12110e"/><stop offset=".06" stop-color="#756c5e"/>
+      <stop offset=".13" stop-color="#302e2c"/><stop offset=".95" stop-color="#161412"/>
+      <stop offset=".97" stop-color="#5c544c"/><stop offset="1" stop-color="#0a0908"/>
+    </linearGradient>
+    <filter id="light" x="-20%" y="-150%" width="140%" height="400%">
+      <feGaussianBlur stdDeviation="21"/>
+    </filter>
+    <filter id="grain"><feTurbulence baseFrequency=".53" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <rect width="1200" height="480" fill="url(#rim)"/>
+  <path fill="url(#enamel)" d="M9 60h1182v396H9z"/>
+  <path stroke="#e7dfc9" stroke-width="5" d="M10 92h1180"/>
+  <rect x="56" y="22" width="1088" height="32" fill="#ffebbe" filter="url(#light)"/>
+  <rect x="55" y="19" width="1090" height="32" rx="8" fill="#fffef3"/>
+  <g fill="#f6edd4" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700" font-size="165" letter-spacing="-6">
+    <text x="35" y="245">Manhattan &amp;</text>
+    <text x="35" y="407">Brooklyn</text>
+  </g>
+  <path stroke="#12110f" stroke-width="12" stroke-linecap="round" d="M28 117h1m1142 0h1M28 430h1m1142 0h1"/>
+  <rect width="1200" height="480" filter="url(#grain)" opacity=".09"/>
+</svg>
